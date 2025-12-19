@@ -1,0 +1,15 @@
+# Ignore all executable files
+*.exe
+
+# Ignore compiled outputs
+*.out
+*.o
+a.out
+
+# Ignore OS files
+Thumbs.db
+.DS_Store
+
+# Ignore editor folders
+.vscode/
+.idea/
